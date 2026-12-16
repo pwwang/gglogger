@@ -7,6 +7,7 @@ test_that("namespace exposes callable load, attach, and unload lifecycle hooks",
     expect_true(exists(nm, envir = ns, inherits = FALSE))
     expect_true(is.function(get(nm, envir = ns)))
   }
-  # The unload hook must be safe to invoke when newer S7 hooks are unavailable.
-  expect_error(get(".onUnload", envir = ns)(), NA)
+  # Do not invoke .onUnload() here: it calls S7_on_unload() and unregisters the
+  # S7 + methods, mutating package state for the tests that run after this file.
+  expect_true("..." %in% names(formals(get(".onUnload", envir = ns))))
 })
