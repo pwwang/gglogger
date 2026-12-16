@@ -1,0 +1,50 @@
+{
+ "repo": "gglogger",
+ "suite": {
+  "rc": 0,
+  "n": 6,
+  "wall_s": 2.54,
+  "failed": 0,
+  "errored": 0,
+  "skipped": 0,
+  "passing": 6
+ },
+ "collect_missing": [],
+ "checks": [],
+ "prefix_results": [
+  {
+   "nodeid": "tests/testthat/test-property-evaluate-logs.R::evaluating logs returns a ggplot that keeps the same logs",
+   "pre_fix_commit": "3f56bf12f1a4fb982cb958376cac0f3e399cee52",
+   "outcome": "errored_pre_fix"
+  },
+  {
+   "nodeid": "tests/testthat/test-property-add-error.R::adding an incompatible object raises a 'Cannot add' error",
+   "pre_fix_commit": "5761969200760e0078bd1823cf8c54ff868e0420",
+   "outcome": "failed_pre_fix"
+  },
+  {
+   "nodeid": "tests/testthat/test-property-register-class.R::register preserves ggplot classes, adds gg_logs, and logs the call",
+   "pre_fix_commit": "9f38930d34d79763f0e328b38755436e04b13f8d",
+   "outcome": "failed_pre_fix"
+  },
+  {
+   "nodeid": "tests/testthat/test-property-print-contract.R::print methods emit and invisibly return stringify plus newline",
+   "pre_fix_commit": "ab1611db75cafcf8a3e88e569e36a86c893b9074",
+   "outcome": "failed_pre_fix"
+  },
+  {
+   "nodeid": "tests/testthat/test-property-theme-addition.R::adding themes to a logged ggplot succeeds and logs the theme call",
+   "pre_fix_commit": "c2afe43d69599038d1254192a9e7b8a845486a08",
+   "outcome": "failed_pre_fix"
+  },
+  {
+   "nodeid": "tests/testthat/test-property-s7-hooks.R::namespace exposes callable load, attach, and unload lifecycle hooks",
+   "pre_fix_commit": "d245539d8025cc5a96a0255b4c7f726e7edac5f4",
+   "outcome": "failed_pre_fix"
+  }
+ ],
+ "demonstrated": {
+  "failed_pre_fix": 5,
+  "errored_pre_fix": 1
+ }
+}
